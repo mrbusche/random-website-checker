@@ -26,6 +26,7 @@ Blu-ray Disc
 Backrooms : ON ORDER
 ... Backrooms : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -35,6 +36,7 @@ DVD
 Baskets season 1 : ON ORDER
 ... Baskets season 1 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -44,6 +46,7 @@ DVD
 Baskets season 2 : ON ORDER
 ... Baskets season 2 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -53,6 +56,7 @@ DVD
 Baskets season 3 : ON ORDER
 ... Baskets season 3 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -62,6 +66,7 @@ DVD
 Baskets season 4 : ON ORDER
 ... Baskets season 4 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -79,38 +84,42 @@ Availability
 Full Display
 Place Request
 Add to My List  
-Blu-ray Disc
+DVD
 7.	
 Buddy : ON ORDER
 ... Buddy : ON ORDER ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-DVD
-8.	
-Buddy : ON ORDER
-... Buddy : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
 Add to My List  
 Blu-ray Disc
-9.	
-Coyote vs. ACME : ON ORDER
-... Coyote vs. ACME : ON ORDER ...
+8.	
+Buddy : ON ORDER
+... Buddy : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
 Add to My List  
 DVD
+9.	
+Coyote vs. ACME : ON ORDER
+... Coyote vs. ACME : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
+Availability
+Full Display
+Place Request
+Add to My List  
+Blu-ray Disc
 10.	
 Coyote vs. ACME : ON ORDER
 ... Coyote vs. ACME : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -118,12 +127,11 @@ Add to My List
 A day of fallen night
 Book
 2023
-4.5/5 stars (10194)
 11.	
 A day of fallen night
 by Shannon, Samantha, 1991- author.
 ... Brodart Bibz On - Order Record. ...
-System Availability: 1 (of 1)
+System Availability: 0 (of 1)
 Call Number: F Shannon
 Summary: The stunning, standalone prequel to the New York Times bestselling The Priory of the Orange Tree. In A Day of Fallen Night, Samantha Shannon sweeps readers back to the universe of Priory of the Orange Tree and into the lives of four women, showing us a course of events that shaped their world for generations to come. Tunuva Melim is a sister of the Priory. For fifty years, she has trained to slay wyrms – but none have appeared since the Nameless One, and the younger generation is starting to question the Priory's purpose. To the north, in the Queendom of Inys, Sabran the Ambitious has married the new King of Hróth, narrowly saving both realms from ruin. Their daughter, Glorian, trails in their shadow – exactly where she wants to be. The dragons of the East have slept for centuries. Dumai has spent her life in a Seiikinese mountain temple, trying to wake the gods from their long slumber. Now someone from her mother's past is coming to upend her fate. When the Dreadmount erupts, bringing with it an age of terror and violence, these women must find the strength to protect humankind from a devastating threat.
 Availability
@@ -135,6 +143,7 @@ Blu-ray Disc
 Dracula (2026) : ON ORDER
 ... Dracula (2026) : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -144,24 +153,27 @@ Blu-ray Disc
 Expendables three film collection : ON ORDER
 ... Expendables three film collection : ON ORDER ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-Blu-ray Disc
-14.	
-Forgotten Island : ON ORDER
-... Forgotten Island : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
 Add to My List  
 DVD
+14.	
+Forgotten Island : ON ORDER
+... Forgotten Island : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
+Availability
+Full Display
+Place Request
+Add to My List  
+Blu-ray Disc
 15.	
 Forgotten Island : ON ORDER
 ... Forgotten Island : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -172,6 +184,7 @@ Insight : case files from the psychic world.
 by Browne, Sylvia
 ... On order . ...
 System Availability: 0 (of 0)
+Call Number: Ro
 Availability
 Full Display
 Place Request
@@ -181,6 +194,7 @@ DVD
 Heart of the beast : ON ORDER
 ... Heart of the beast : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -190,6 +204,7 @@ Blu-ray Disc
 Heart of the beast : ON ORDER
 ... Heart of the beast : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -200,24 +215,27 @@ Running with scissors : a memoir.
 by Burroughs, Augusten
 ... On order . ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-Blu-ray Disc
-20.	
-Insidious out of the further : ON ORDER
-... Insidious out of the further : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: B Bur
 Availability
 Full Display
 Place Request
 Add to My List  
 DVD
+20.	
+Insidious out of the further : ON ORDER
+... Insidious out of the further : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
+Availability
+Full Display
+Place Request
+Add to My List  
+Blu-ray Disc
 21.	
 Insidious out of the further : ON ORDER
 ... Insidious out of the further : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -238,7 +256,6 @@ Add to My List
 Love and lavender
 Large Print
 2022
-4/5 stars (528)
 23.	
 Love and lavender
 by Kilpack, Josi S., author.
@@ -253,7 +270,6 @@ Add to My List
 The ministry of truth : the biography of George Orwell's 1984
 Book
 2019
-4/5 stars (260)
 24.	
 The ministry of truth : the biography of George Orwell's 1984
 by Lynskey, Dorian, author.
@@ -270,24 +286,27 @@ Blu-ray Disc
 Other mommy : ON ORDER
 ... Other mommy : ON ORDER ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-Blu-ray Disc
-26.	
-Practical Magic 2 : ON ORDER
-... Practical Magic 2 : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
 Add to My List  
 DVD
+26.	
+Practical Magic 2 : ON ORDER
+... Practical Magic 2 : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
+Availability
+Full Display
+Place Request
+Add to My List  
+Blu-ray Disc
 27.	
 Practical Magic 2 : ON ORDER
 ... Practical Magic 2 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -297,6 +316,7 @@ DVD
 Resident Evil (2026) : ON ORDER
 ... Resident Evil (2026) : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -306,6 +326,7 @@ Blu-ray Disc
 Resident Evil (2026) : ON ORDER
 ... Resident Evil (2026) : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -315,24 +336,27 @@ DVD
 Some kind of heaven : ON ORDER
 ... Some kind of heaven : ON ORDER ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-Blu-ray Disc
-31.	
-Spider-man brand new day : ON ORDER
-... Spider-man brand new day : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
 Add to My List  
 DVD
+31.	
+Spider-man brand new day : ON ORDER
+... Spider-man brand new day : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
+Availability
+Full Display
+Place Request
+Add to My List  
+Blu-ray Disc
 32.	
 Spider-man brand new day : ON ORDER
 ... Spider-man brand new day : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -342,6 +366,7 @@ DVD
 Star Trek: Starfleet Academy season 1 : ON ORDER
 ... Star Trek: Starfleet Academy season 1 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -351,24 +376,27 @@ Blu-ray Disc
 Star Trek: Starfleet Academy season 1 : ON ORDER
 ... Star Trek: Starfleet Academy season 1 : ON ORDER ...
 System Availability: 0 (of 0)
-Availability
-Full Display
-Place Request
-Add to My List  
-DVD
-35.	
-Verity : ON ORDER
-... Verity : ON ORDER ...
-System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
 Add to My List  
 Blu-ray Disc
+35.	
+Verity : ON ORDER
+... Verity : ON ORDER ...
+System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
+Availability
+Full Display
+Place Request
+Add to My List  
+DVD
 36.	
 Verity : ON ORDER
 ... Verity : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -378,6 +406,7 @@ DVD
 The weight : ON ORDER
 ... The weight : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -387,6 +416,7 @@ Blu-ray Disc
 The weight : ON ORDER
 ... The weight : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER BLU-RAY
 Availability
 Full Display
 Place Request
@@ -396,6 +426,7 @@ DVD
 Yellowjackets season 3 : ON ORDER
 ... Yellowjackets season 3 : ON ORDER ...
 System Availability: 0 (of 0)
+Call Number: ON ORDER DVD
 Availability
 Full Display
 Place Request
@@ -406,7 +437,7 @@ Add to My List
 «<1>»
 Narrow your search
 Available Now at Kirkendall
-Available Now  (5)
+Available Now  (4)
 Type of Material
 Projected Medium  (34)
 Videorecording  (34)
@@ -433,7 +464,7 @@ Mayfiled family series ; 4  (1)
 The roots of chaos  (1)
 Assigned Branch
 Local
-Ankeny Kirkendall Public Library   (5)
+Ankeny Kirkendall Public Library  (5)
 Literary Form
 Fiction  (2)
 Non-fiction  (1)
@@ -476,6 +507,7 @@ Kreyòl Ayisyen
 Library Info
 Portal
 Web Site
+Ask Us
 Search
 Keyword
 Browse
