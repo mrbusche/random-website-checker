@@ -21,9 +21,9 @@
     "test:ui": "playwright test --ui"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@types/node": "26.6.12",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0"
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0"
   }
 }
